@@ -291,10 +291,11 @@
                     <h2 class="text-4xl font-extrabold mb-4">Let's Work <span class="text-gradient">Together</span></h2>
                     <p class="text-gray-400 mb-10">I’m taking on new projects and love building clean, practical web
                         solutions. Feel free to reach out and start a conversation..</p>
-                   <form 
+<form 
   name="contact"
   method="POST"
   data-netlify="true"
+  action="/thank-you.html"
   style="
     max-width:900px;
     margin:40px auto;
@@ -306,22 +307,13 @@
   <!-- Required for Netlify -->
   <input type="hidden" name="form-name" value="contact">
 
-  <!-- Name + Email Row -->
   <div style="display:flex; gap:20px; width:100%;">
     <input
       type="text"
       name="name"
       placeholder="Your Name"
       required
-      style="
-        flex:1;
-        padding:14px;
-        border-radius:8px;
-        border:none;
-        outline:none;
-        background:#000801;
-        color:white;
-      "
+      style="flex:1; padding:14px; background:#000801; color:white; border:none; border-radius:8px;"
     >
 
     <input
@@ -329,52 +321,25 @@
       name="email"
       placeholder="Email Address"
       required
-      style="
-        flex:1;
-        padding:14px;
-        border-radius:8px;
-        border:none;
-        outline:none;
-        background: #000801;
-        color:white;
-      "
+      style="flex:1; padding:14px; background:#000801; color:white; border:none; border-radius:8px;"
     >
   </div>
 
-  <!-- Message -->
   <textarea
     name="message"
     placeholder="Your Message"
     required
-    style="
-      width:100%;
-      min-height:150px;
-      padding:14px;
-      border-radius:8px;
-      border:none;
-      outline:none;
-      resize:none;
-      background: #000801;
-      color: white;
-    "
+    style="min-height:150px; padding:14px; background:#000801; color:white; border:none; border-radius:8px;"
   ></textarea>
 
-  <!-- Button -->
   <button
     type="submit"
-    style="
-      padding:14px;
-      border-radius:30px;
-      background:linear-gradient(90deg,#2ecc71,#27ae60);
-      color:white;
-      font-size:16px;
-      border:none;
-      cursor:pointer;
-    "
+    style="padding:14px; border-radius:30px; background:linear-gradient(90deg,#2ecc71,#27ae60); color:white; border:none;"
   >
     <b>Send Message</b>
   </button>
 </form>
+
 
 
                     <div class="mt-12 flex flex-col md:flex-row justify-center gap-8 text-gray-400">
